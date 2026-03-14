@@ -1,0 +1,27 @@
+<div class="profile-simple-wrap">
+  <div class="card profile-simple-card">
+
+    <div class="card-avatar-header">
+      <div class="avatar-large">{{firstLetter user.fullName}}</div>
+      <h3 class="profile-name">{{user.fullName}}</h3>
+      <p class="profile-username">@{{user.username}}</p>
+    </div>
+
+    <div class="card-section">
+      <p class="section-label">Details</p>
+      <div class="info-row"><span class="info-key">Full name</span><span class="info-val">{{user.fullName}}</span></div>
+      <div class="info-row"><span class="info-key">Email</span><span class="info-val">{{user.email}}</span></div>
+      <div class="info-row"><span class="info-key">Username</span><span class="info-val">@{{user.username}}</span></div>
+    </div>
+
+    <div class="card-section">
+      <p class="section-label">Bio</p>
+      <p class="bio-text">{{user.bio}}</p>
+    </div>
+
+    <div class="card-section profile-actions">
+      <a href="/logout" class="btn btn-danger">Sign out</a>
+    </div>
+
+  </div>
+</div>

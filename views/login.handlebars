@@ -1,0 +1,56 @@
+<div class="auth-container">
+    <div class="auth-card">
+
+        <div class="brand">
+            <h1 class="brand-name">Campus Portal</h1>
+        </div>
+
+        {{#if error}}
+        <div class="alert alert-error">
+            <span class="alert-icon">⚠</span>
+            <span>{{error}}</span>
+        </div>
+        {{/if}}
+
+        <form action="/login" method="POST" class="auth-form" novalidate>
+            <div class="field">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    required
+                />
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                />
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Sign In
+                <span class="btn-arrow">→</span>
+            </button>
+        </form>
+
+        <p class="hint-text">
+            Demo: <code>admin</code> / <code>password123</code>
+        </p>
+    </div>
+
+    <div class="auth-deco" aria-hidden="true">
+        <div class="deco-circle deco-1"></div>
+        <div class="deco-circle deco-2"></div>
+        <div class="deco-circle deco-3"></div>
+    </div>
+</div>
